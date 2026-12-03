@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T10:35:25.559Z",
+  "updated": "2026-12-03T14:53:28.711Z",
   "region": "na",
   "generator": "Stalcrafter-X",
   "items": {
@@ -419,7 +419,7 @@
       "divisor": null,
       "stale": true,
       "staleSince": "2026-09-10T16:13:39.641Z",
-      "storedTrades": 6,
+      "storedTrades": 0,
       "newTrades": 0,
       "acceptedPages": 0,
       "rejectedPages": 2,
@@ -721,76 +721,76 @@
       "divisor": null,
       "reportedTotal": 29103,
       "storedTrades": 200,
-      "newTrades": 200,
-      "acceptedPages": 1,
-      "rejectedPages": 0,
+      "newTrades": 0,
+      "acceptedPages": 0,
+      "rejectedPages": 2,
       "windows": {
         "24h": {
-          "avg": 786400,
-          "median": 650000,
-          "p25": 109250,
-          "p75": 1087500,
-          "min": 50000,
-          "max": 2500000,
-          "count": 12,
-          "clean": 10,
-          "units": 10
+          "avg": null,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "min": null,
+          "max": null,
+          "count": 0,
+          "clean": 0,
+          "units": 0
         },
         "7d": {
-          "avg": 263753,
-          "median": 110000,
-          "p25": 68000,
-          "p75": 382500,
+          "avg": 263445,
+          "median": 100000,
+          "p25": 61250,
+          "p75": 390000,
           "min": 5000,
-          "max": 1300000,
-          "count": 125,
-          "clean": 96,
-          "units": 96
+          "max": 1200000,
+          "count": 107,
+          "clean": 82,
+          "units": 82
         }
       },
       "quality": {
-        "spread": 38.333333333333336,
+        "spread": 48.71792307692308,
         "tiers": [
           {
             "quality": 0,
-            "count": 9,
-            "share": 0.072,
-            "avg": 42000,
-            "median": 45000,
+            "count": 6,
+            "share": 0.056074766355140186,
+            "avg": 35500,
+            "median": 39000,
             "min": 5000,
-            "max": 69000
+            "max": 50000
           },
           {
             "quality": 1,
-            "count": 46,
-            "share": 0.368,
-            "avg": 136388,
-            "median": 75000,
+            "count": 42,
+            "share": 0.3925233644859813,
+            "avg": 139139,
+            "median": 74994,
             "min": 30000,
             "max": 950000
           },
           {
             "quality": 2,
-            "count": 46,
-            "share": 0.368,
-            "avg": 817276,
-            "median": 409500,
+            "count": 39,
+            "share": 0.3644859813084112,
+            "avg": 865946,
+            "median": 450000,
             "min": 100000,
             "max": 5000010
           },
           {
             "quality": 3,
-            "count": 22,
-            "share": 0.176,
-            "avg": 3064237,
-            "median": 1725000,
+            "count": 18,
+            "share": 0.16822429906542055,
+            "avg": 3440549,
+            "median": 1899999,
             "min": 1034891,
             "max": 6999999
           },
           {
             "quality": 4,
             "count": 2,
-            "share": 0.016,
+            "share": 0.018691588785046728,
             "avg": 20210210,
             "median": 20210210,
             "min": 19999999,
@@ -1954,8 +1954,8 @@
   },
   "source": {
     "host": "stalcraftdb.net",
-    "requests": 363,
-    "stubsRejected": 362,
+    "requests": 366,
+    "stubsRejected": 366,
     "rateLimitHits": 0,
     "carriedForward": 16,
     "banned": false

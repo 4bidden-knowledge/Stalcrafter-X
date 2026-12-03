@@ -1,29 +1,11 @@
 {
-  "updated": "2026-12-02T10:35:25.559Z",
+  "updated": "2026-12-03T14:53:28.711Z",
   "region": "na",
   "outlierDetectionSettings": {
     "madThreshold": 2.5,
     "minSamplesForDetection": 5
   },
   "outliers": [
-    {
-      "itemKey": "spiral",
-      "windowDays": 1,
-      "timestamp": "2026-12-02T03:21:38.000Z",
-      "price": 6000000,
-      "amount": 1,
-      "unitPrice": 6000000,
-      "reason": "MAD_outlier"
-    },
-    {
-      "itemKey": "spiral",
-      "windowDays": 1,
-      "timestamp": "2026-12-01T17:59:06.000Z",
-      "price": 6500000,
-      "amount": 1,
-      "unitPrice": 6500000,
-      "reason": "MAD_outlier"
-    },
     {
       "itemKey": "spiral",
       "windowDays": 7,
@@ -247,42 +229,6 @@
       "price": 1500000,
       "amount": 1,
       "unitPrice": 1500000,
-      "reason": "MAD_outlier"
-    },
-    {
-      "itemKey": "spiral",
-      "windowDays": 7,
-      "timestamp": "2026-11-26T13:29:46.000Z",
-      "price": 2000000,
-      "amount": 1,
-      "unitPrice": 2000000,
-      "reason": "MAD_outlier"
-    },
-    {
-      "itemKey": "spiral",
-      "windowDays": 7,
-      "timestamp": "2026-11-26T08:28:46.000Z",
-      "price": 1450000,
-      "amount": 1,
-      "unitPrice": 1450000,
-      "reason": "MAD_outlier"
-    },
-    {
-      "itemKey": "spiral",
-      "windowDays": 7,
-      "timestamp": "2026-11-25T19:22:21.000Z",
-      "price": 1400000,
-      "amount": 1,
-      "unitPrice": 1400000,
-      "reason": "MAD_outlier"
-    },
-    {
-      "itemKey": "spiral",
-      "windowDays": 7,
-      "timestamp": "2026-11-25T17:58:15.000Z",
-      "price": 1333333,
-      "amount": 1,
-      "unitPrice": 1333333,
       "reason": "MAD_outlier"
     }
   ]
