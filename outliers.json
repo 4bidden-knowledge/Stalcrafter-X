@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:12:38.976Z",
+  "updated": "2026-12-05T20:14:24.433Z",
   "region": "na",
   "outlierDetectionSettings": {
     "madThreshold": 2.5,
@@ -31,6 +31,15 @@
       "price": 6500000,
       "amount": 1,
       "unitPrice": 6500000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "spiral",
+      "windowDays": 7,
+      "timestamp": "2026-12-01T14:43:00.000Z",
+      "price": 1200000,
+      "amount": 1,
+      "unitPrice": 1200000,
       "reason": "MAD_outlier"
     },
     {
@@ -139,15 +148,6 @@
       "price": 3600000,
       "amount": 1,
       "unitPrice": 3600000,
-      "reason": "MAD_outlier"
-    },
-    {
-      "itemKey": "spiral",
-      "windowDays": 7,
-      "timestamp": "2026-11-28T19:02:41.000Z",
-      "price": 1695000,
-      "amount": 1,
-      "unitPrice": 1695000,
       "reason": "MAD_outlier"
     }
   ]
