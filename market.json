@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:14:24.433Z",
+  "updated": "2026-12-06T06:59:32.644Z",
   "region": "na",
   "generator": "Stalcrafter-X",
   "items": {
@@ -737,54 +737,54 @@
           "units": 0
         },
         "7d": {
-          "avg": 244732,
+          "avg": 260884,
           "median": 100000,
-          "p25": 70000,
-          "p75": 350000,
-          "min": 5000,
-          "max": 950000,
-          "count": 73,
-          "clean": 57,
-          "units": 57
+          "p25": 75000,
+          "p75": 444444,
+          "min": 30000,
+          "max": 1200000,
+          "count": 57,
+          "clean": 45,
+          "units": 45
         }
       },
       "quality": {
-        "spread": 141.02564102564102,
+        "spread": 66.66666666666667,
         "tiers": [
           {
             "quality": 0,
-            "count": 4,
-            "share": 0.0547945205479452,
-            "avg": 33250,
-            "median": 39000,
-            "min": 5000,
+            "count": 2,
+            "share": 0.03508771929824561,
+            "avg": 45000,
+            "median": 45000,
+            "min": 40000,
             "max": 50000
           },
           {
             "quality": 1,
-            "count": 33,
-            "share": 0.4520547945205479,
-            "avg": 161514,
-            "median": 80000,
+            "count": 27,
+            "share": 0.47368421052631576,
+            "avg": 123036,
+            "median": 90000,
             "min": 30000,
-            "max": 950000
+            "max": 750000
           },
           {
             "quality": 2,
-            "count": 26,
-            "share": 0.3561643835616438,
-            "avg": 921073,
-            "median": 475000,
-            "min": 100000,
-            "max": 3600000
+            "count": 20,
+            "share": 0.3508771929824561,
+            "avg": 949444,
+            "median": 525000,
+            "min": 333333,
+            "max": 3211111
           },
           {
             "quality": 3,
-            "count": 10,
-            "share": 0.136986301369863,
-            "avg": 4410000,
-            "median": 5500000,
-            "min": 1699999,
+            "count": 8,
+            "share": 0.14035087719298245,
+            "avg": 5087500,
+            "median": 6000000,
+            "min": 2000000,
             "max": 6700000
           }
         ]
@@ -1870,38 +1870,75 @@
       "id": "y5k0",
       "label": "Whirlwind",
       "divisor": null,
-      "reportedTotal": null,
-      "storedTrades": 0,
-      "newTrades": 0,
-      "acceptedPages": 0,
-      "rejectedPages": 2,
+      "reportedTotal": 12197,
+      "storedTrades": 200,
+      "newTrades": 200,
+      "acceptedPages": 1,
+      "rejectedPages": 0,
       "windows": {
         "24h": {
-          "avg": null,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "min": null,
-          "max": null,
-          "count": 0,
-          "clean": 0,
-          "units": 0
+          "avg": 4066667,
+          "median": 3100000,
+          "p25": 450000,
+          "p75": 7250000,
+          "min": 200000,
+          "max": 9799999,
+          "count": 6,
+          "clean": 6,
+          "units": 6
         },
         "7d": {
-          "avg": null,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "min": null,
-          "max": null,
-          "count": 0,
-          "clean": 0,
-          "units": 0
+          "avg": 917980,
+          "median": 650000,
+          "p25": 260000,
+          "p75": 1150000,
+          "min": 99999,
+          "max": 3000000,
+          "count": 26,
+          "clean": 22,
+          "units": 22
         }
       },
       "quality": {
-        "spread": null,
-        "tiers": []
+        "spread": 30.427350427350426,
+        "tiers": [
+          {
+            "quality": 0,
+            "count": 2,
+            "share": 0.07692307692307693,
+            "avg": 100000,
+            "median": 100000,
+            "min": 99999,
+            "max": 100000
+          },
+          {
+            "quality": 1,
+            "count": 10,
+            "share": 0.38461538461538464,
+            "avg": 394000,
+            "median": 292500,
+            "min": 200000,
+            "max": 1200000
+          },
+          {
+            "quality": 2,
+            "count": 10,
+            "share": 0.38461538461538464,
+            "avg": 1605555,
+            "median": 1125000,
+            "min": 800000,
+            "max": 3000000
+          },
+          {
+            "quality": 3,
+            "count": 4,
+            "share": 0.15384615384615385,
+            "avg": 8450000,
+            "median": 8900000,
+            "min": 5000000,
+            "max": 10999999
+          }
+        ]
       }
     },
     "centurion_armored_suit": {
@@ -1945,8 +1982,8 @@
   },
   "source": {
     "host": "stalcraftdb.net",
-    "requests": 366,
-    "stubsRejected": 366,
+    "requests": 363,
+    "stubsRejected": 362,
     "rateLimitHits": 0,
     "carriedForward": 16,
     "banned": false
