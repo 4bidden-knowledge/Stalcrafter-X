@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:59:32.644Z",
+  "updated": "2026-12-06T20:14:57.584Z",
   "region": "na",
   "generator": "Stalcrafter-X",
   "items": {
@@ -737,55 +737,46 @@
           "units": 0
         },
         "7d": {
-          "avg": 260884,
+          "avg": 248548,
           "median": 100000,
-          "p25": 75000,
-          "p75": 444444,
+          "p25": 82500,
+          "p75": 486111,
           "min": 30000,
-          "max": 1200000,
-          "count": 57,
-          "clean": 45,
-          "units": 45
+          "max": 750000,
+          "count": 39,
+          "clean": 30,
+          "units": 30
         }
       },
       "quality": {
-        "spread": 66.66666666666667,
+        "spread": 60.60606060606061,
         "tiers": [
           {
-            "quality": 0,
-            "count": 2,
-            "share": 0.03508771929824561,
-            "avg": 45000,
-            "median": 45000,
-            "min": 40000,
-            "max": 50000
-          },
-          {
             "quality": 1,
-            "count": 27,
-            "share": 0.47368421052631576,
-            "avg": 123036,
-            "median": 90000,
+            "count": 22,
+            "share": 0.5641025641025641,
+            "avg": 136454,
+            "median": 99000,
             "min": 30000,
             "max": 750000
           },
           {
             "quality": 2,
-            "count": 20,
-            "share": 0.3508771929824561,
-            "avg": 949444,
-            "median": 525000,
-            "min": 333333,
-            "max": 3211111
+            "count": 11,
+            "share": 0.28205128205128205,
+            "avg": 900404,
+            "median": 600000,
+            "min": 444444,
+            "max": 2500000
           },
           {
             "quality": 3,
-            "count": 8,
-            "share": 0.14035087719298245,
-            "avg": 5087500,
+            "count": 6,
+            "share": 0.15384615384615385,
+            "avg": 5333333,
             "median": 6000000,
-            "min": 2000000,
-            "max": 6700000
+            "min": 2500000,
+            "max": 6500000
           }
         ]
       }
@@ -1872,40 +1863,40 @@
       "divisor": null,
       "reportedTotal": 12197,
       "storedTrades": 200,
-      "newTrades": 200,
-      "acceptedPages": 1,
-      "rejectedPages": 0,
+      "newTrades": 0,
+      "acceptedPages": 0,
+      "rejectedPages": 2,
       "windows": {
         "24h": {
-          "avg": 4066667,
-          "median": 3100000,
-          "p25": 450000,
-          "p75": 7250000,
+          "avg": 2133333,
+          "median": 1200000,
+          "p25": 700000,
+          "p75": 3100000,
           "min": 200000,
-          "max": 9799999,
-          "count": 6,
-          "clean": 6,
-          "units": 6
+          "max": 5000000,
+          "count": 3,
+          "clean": 3,
+          "units": 3
         },
         "7d": {
-          "avg": 917980,
-          "median": 650000,
+          "avg": 940264,
+          "median": 800000,
           "p25": 260000,
-          "p75": 1150000,
+          "p75": 1200000,
           "min": 99999,
           "max": 3000000,
-          "count": 26,
-          "clean": 22,
-          "units": 22
+          "count": 25,
+          "clean": 21,
+          "units": 21
         }
       },
       "quality": {
-        "spread": 30.427350427350426,
+        "spread": 34.23076923076923,
         "tiers": [
           {
             "quality": 0,
             "count": 2,
-            "share": 0.07692307692307693,
+            "share": 0.08,
             "avg": 100000,
             "median": 100000,
             "min": 99999,
@@ -1913,17 +1904,17 @@
           },
           {
             "quality": 1,
-            "count": 10,
-            "share": 0.38461538461538464,
-            "avg": 394000,
-            "median": 292500,
+            "count": 9,
+            "share": 0.36,
+            "avg": 387778,
+            "median": 260000,
             "min": 200000,
             "max": 1200000
           },
           {
             "quality": 2,
             "count": 10,
-            "share": 0.38461538461538464,
+            "share": 0.4,
             "avg": 1605555,
             "median": 1125000,
             "min": 800000,
@@ -1932,7 +1923,7 @@
           {
             "quality": 3,
             "count": 4,
-            "share": 0.15384615384615385,
+            "share": 0.16,
             "avg": 8450000,
             "median": 8900000,
             "min": 5000000,
@@ -1982,8 +1973,8 @@
   },
   "source": {
     "host": "stalcraftdb.net",
-    "requests": 363,
-    "stubsRejected": 362,
+    "requests": 366,
+    "stubsRejected": 366,
     "rateLimitHits": 0,
     "carriedForward": 16,
     "banned": false
