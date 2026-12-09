@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:25:13.757Z",
+  "updated": "2026-12-09T10:52:01.022Z",
   "region": "na",
   "prices": {
     "adv_spare": {
@@ -629,7 +629,9 @@
       "outliersRemoved7d": 0,
       "min7d": 75000,
       "max7d": 6000000,
-      "totalUnits7d": 4
+      "totalUnits7d": 4,
+      "stale": true,
+      "staleSince": "2026-12-09T10:52:01.022Z"
     },
     "coil": {
       "id": "lj0j",
@@ -1223,15 +1225,15 @@
       "outliersRemoved24h": 0,
       "min24h": null,
       "max24h": null,
-      "avg7d": 935754,
-      "mean7d": 935754,
-      "median7d": 562500,
-      "sampleCountLast7d": 17,
-      "cleanSampleCount7d": 14,
+      "avg7d": 930812,
+      "mean7d": 930812,
+      "median7d": 325000,
+      "sampleCountLast7d": 16,
+      "cleanSampleCount7d": 13,
       "outliersRemoved7d": 3,
       "min7d": 100000,
       "max7d": 3000000,
-      "totalUnits7d": 14
+      "totalUnits7d": 13
     },
     "centurion_armored_suit": {
       "id": "4ql1r",
@@ -1254,5 +1256,5 @@
       "totalUnits7d": 0
     }
   },
-  "stale": 16
+  "stale": 17
 }

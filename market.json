@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:25:13.758Z",
+  "updated": "2026-12-09T10:52:01.022Z",
   "region": "na",
   "generator": "Stalcrafter-X",
   "items": {
@@ -719,67 +719,13 @@
       "id": "gyq5",
       "label": "Spiral",
       "divisor": null,
-      "reportedTotal": 29103,
+      "stale": true,
+      "staleSince": "2026-12-09T10:52:01.022Z",
       "storedTrades": 200,
       "newTrades": 0,
       "acceptedPages": 0,
       "rejectedPages": 2,
-      "windows": {
-        "24h": {
-          "avg": null,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "min": null,
-          "max": null,
-          "count": 0,
-          "clean": 0,
-          "units": 0
-        },
-        "7d": {
-          "avg": 2293750,
-          "median": 1550000,
-          "p25": 468750,
-          "p75": 3375000,
-          "min": 75000,
-          "max": 6000000,
-          "count": 4,
-          "clean": 4,
-          "units": 4
-        }
-      },
-      "quality": {
-        "spread": null,
-        "tiers": [
-          {
-            "quality": 1,
-            "count": 1,
-            "share": 0.25,
-            "avg": 75000,
-            "median": 75000,
-            "min": 75000,
-            "max": 75000
-          },
-          {
-            "quality": 2,
-            "count": 1,
-            "share": 0.25,
-            "avg": 600000,
-            "median": 600000,
-            "min": 600000,
-            "max": 600000
-          },
-          {
-            "quality": 3,
-            "count": 2,
-            "share": 0.5,
-            "avg": 4250000,
-            "median": 4250000,
-            "min": 2500000,
-            "max": 6000000
-          }
-        ]
-      }
+      "note": "no usable trades this run; previous values carried forward"
     },
     "coil": {
       "id": "lj0j",
@@ -1879,15 +1825,15 @@
           "units": 0
         },
         "7d": {
-          "avg": 935754,
-          "median": 562500,
-          "p25": 215000,
-          "p75": 1150000,
+          "avg": 930812,
+          "median": 325000,
+          "p25": 200000,
+          "p75": 1200000,
           "min": 100000,
           "max": 3000000,
-          "count": 17,
-          "clean": 14,
-          "units": 14
+          "count": 16,
+          "clean": 13,
+          "units": 13
         }
       },
       "quality": {
@@ -1896,7 +1842,7 @@
           {
             "quality": 0,
             "count": 1,
-            "share": 0.058823529411764705,
+            "share": 0.0625,
             "avg": 100000,
             "median": 100000,
             "min": 100000,
@@ -1905,7 +1851,7 @@
           {
             "quality": 1,
             "count": 7,
-            "share": 0.4117647058823529,
+            "share": 0.4375,
             "avg": 377857,
             "median": 260000,
             "min": 200000,
@@ -1913,17 +1859,17 @@
           },
           {
             "quality": 2,
-            "count": 6,
-            "share": 0.35294117647058826,
-            "avg": 1725926,
-            "median": 1277778,
+            "count": 5,
+            "share": 0.3125,
+            "avg": 1871111,
+            "median": 1555555,
             "min": 800000,
             "max": 3000000
           },
           {
             "quality": 3,
             "count": 3,
-            "share": 0.17647058823529413,
+            "share": 0.1875,
             "avg": 7600000,
             "median": 8000000,
             "min": 5000000,
@@ -1976,7 +1922,7 @@
     "requests": 366,
     "stubsRejected": 366,
     "rateLimitHits": 0,
-    "carriedForward": 16,
+    "carriedForward": 17,
     "banned": false
   }
 }
