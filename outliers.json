@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-11T05:40:26.991Z",
+  "updated": "2026-12-12T05:39:42.600Z",
   "region": "na",
   "outlierDetectionSettings": {
     "madThreshold": 2.5,
     "minSamplesForDetection": 5
   },
-  "outliers": [
-    {
-      "itemKey": "whirlwind",
-      "windowDays": 7,
-      "timestamp": "2026-12-06T01:28:30.000Z",
-      "price": 5000000,
-      "amount": 1,
-      "unitPrice": 5000000,
-      "reason": "MAD_outlier"
-    },
-    {
-      "itemKey": "whirlwind",
-      "windowDays": 7,
-      "timestamp": "2026-12-05T19:31:14.000Z",
-      "price": 8000000,
-      "amount": 1,
-      "unitPrice": 8000000,
-      "reason": "MAD_outlier"
-    },
-    {
-      "itemKey": "whirlwind",
-      "windowDays": 7,
-      "timestamp": "2026-12-05T11:38:55.000Z",
-      "price": 9799999,
-      "amount": 1,
-      "unitPrice": 9799999,
-      "reason": "MAD_outlier"
-    }
-  ]
+  "outliers": []
 }
