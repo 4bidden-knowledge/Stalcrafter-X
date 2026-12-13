@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:39:42.600Z",
+  "updated": "2026-12-13T04:11:42.664Z",
   "region": "na",
   "generator": "Stalcrafter-X",
   "items": {
@@ -469,7 +469,7 @@
       "divisor": null,
       "stale": true,
       "staleSince": "2026-10-07T05:31:27.715Z",
-      "storedTrades": 184,
+      "storedTrades": 173,
       "newTrades": 0,
       "acceptedPages": 0,
       "rejectedPages": 2,
@@ -1807,58 +1807,13 @@
       "id": "y5k0",
       "label": "Whirlwind",
       "divisor": null,
-      "reportedTotal": 12197,
+      "stale": true,
+      "staleSince": "2026-12-13T04:11:42.664Z",
       "storedTrades": 200,
       "newTrades": 0,
       "acceptedPages": 0,
       "rejectedPages": 2,
-      "windows": {
-        "24h": {
-          "avg": null,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "min": null,
-          "max": null,
-          "count": 0,
-          "clean": 0,
-          "units": 0
-        },
-        "7d": {
-          "avg": 4066667,
-          "median": 3100000,
-          "p25": 450000,
-          "p75": 7250000,
-          "min": 200000,
-          "max": 9799999,
-          "count": 6,
-          "clean": 6,
-          "units": 6
-        }
-      },
-      "quality": {
-        "spread": 40,
-        "tiers": [
-          {
-            "quality": 1,
-            "count": 3,
-            "share": 0.5,
-            "avg": 533333,
-            "median": 200000,
-            "min": 200000,
-            "max": 1200000
-          },
-          {
-            "quality": 3,
-            "count": 3,
-            "share": 0.5,
-            "avg": 7600000,
-            "median": 8000000,
-            "min": 5000000,
-            "max": 9799999
-          }
-        ]
-      }
+      "note": "no usable trades this run; previous values carried forward"
     },
     "centurion_armored_suit": {
       "id": "4ql1r",
@@ -1904,7 +1859,7 @@
     "requests": 366,
     "stubsRejected": 366,
     "rateLimitHits": 0,
-    "carriedForward": 17,
+    "carriedForward": 18,
     "banned": false
   }
 }
