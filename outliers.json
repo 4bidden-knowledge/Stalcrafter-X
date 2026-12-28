@@ -1,9 +1,145 @@
 {
-  "updated": "2026-12-28T05:48:51.264Z",
+  "updated": "2026-12-28T22:14:54.614Z",
   "region": "na",
   "outlierDetectionSettings": {
     "madThreshold": 2.5,
     "minSamplesForDetection": 5
   },
-  "outliers": []
+  "outliers": [
+    {
+      "itemKey": "prism",
+      "windowDays": 1,
+      "timestamp": "2026-12-28T19:04:17.000Z",
+      "price": 24999995,
+      "amount": 1,
+      "unitPrice": 24999995,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 1,
+      "timestamp": "2026-12-28T15:19:04.000Z",
+      "price": 25000000,
+      "amount": 1,
+      "unitPrice": 25000000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-28T19:04:17.000Z",
+      "price": 24999995,
+      "amount": 1,
+      "unitPrice": 24999995,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-28T15:19:04.000Z",
+      "price": 25000000,
+      "amount": 1,
+      "unitPrice": 25000000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-27T16:23:12.000Z",
+      "price": 25000000,
+      "amount": 1,
+      "unitPrice": 25000000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-26T22:41:54.000Z",
+      "price": 25000000,
+      "amount": 1,
+      "unitPrice": 25000000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-24T17:30:40.000Z",
+      "price": 25500000,
+      "amount": 1,
+      "unitPrice": 25500000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-24T00:53:47.000Z",
+      "price": 28000000,
+      "amount": 1,
+      "unitPrice": 28000000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-23T22:53:54.000Z",
+      "price": 28000000,
+      "amount": 1,
+      "unitPrice": 28000000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-23T20:02:49.000Z",
+      "price": 27500000,
+      "amount": 1,
+      "unitPrice": 27500000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-23T05:05:09.000Z",
+      "price": 175000000,
+      "amount": 1,
+      "unitPrice": 175000000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-23T04:24:28.000Z",
+      "price": 31500000,
+      "amount": 1,
+      "unitPrice": 31500000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-22T10:52:53.000Z",
+      "price": 25000000,
+      "amount": 1,
+      "unitPrice": 25000000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-22T07:45:30.000Z",
+      "price": 34500000,
+      "amount": 1,
+      "unitPrice": 34500000,
+      "reason": "MAD_outlier"
+    },
+    {
+      "itemKey": "prism",
+      "windowDays": 7,
+      "timestamp": "2026-12-22T06:44:17.000Z",
+      "price": 32676767,
+      "amount": 1,
+      "unitPrice": 32676767,
+      "reason": "MAD_outlier"
+    }
+  ]
 }

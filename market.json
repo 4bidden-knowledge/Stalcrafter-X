@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:48:51.264Z",
+  "updated": "2026-12-28T22:14:54.614Z",
   "region": "na",
   "generator": "Stalcrafter-X",
   "items": {
@@ -469,7 +469,7 @@
       "divisor": null,
       "stale": true,
       "staleSince": "2026-10-07T05:31:27.715Z",
-      "storedTrades": 13,
+      "storedTrades": 6,
       "newTrades": 0,
       "acceptedPages": 0,
       "rejectedPages": 2,
@@ -479,13 +479,85 @@
       "id": "y5w3",
       "label": "Prism",
       "divisor": null,
-      "stale": true,
-      "staleSince": "2026-10-11T17:36:30.039Z",
-      "storedTrades": 87,
-      "newTrades": 0,
-      "acceptedPages": 0,
-      "rejectedPages": 2,
-      "note": "no usable trades this run; previous values carried forward"
+      "reportedTotal": 8134,
+      "storedTrades": 280,
+      "newTrades": 200,
+      "acceptedPages": 1,
+      "rejectedPages": 0,
+      "windows": {
+        "24h": {
+          "avg": 2813518,
+          "median": 1700000,
+          "p25": 400000,
+          "p75": 5650000,
+          "min": 300000,
+          "max": 5900000,
+          "count": 17,
+          "clean": 15,
+          "units": 15
+        },
+        "7d": {
+          "avg": 2497334,
+          "median": 1900000,
+          "p25": 400000,
+          "p75": 4175000,
+          "min": 200000,
+          "max": 7000000,
+          "count": 108,
+          "clean": 95,
+          "units": 95
+        }
+      },
+      "quality": {
+        "spread": 88.33333333333333,
+        "tiers": [
+          {
+            "quality": 0,
+            "count": 11,
+            "share": 0.10185185185185185,
+            "avg": 308182,
+            "median": 300000,
+            "min": 200000,
+            "max": 400000
+          },
+          {
+            "quality": 1,
+            "count": 48,
+            "share": 0.4444444444444444,
+            "avg": 1054063,
+            "median": 500000,
+            "min": 300000,
+            "max": 2489999
+          },
+          {
+            "quality": 2,
+            "count": 36,
+            "share": 0.3333333333333333,
+            "avg": 5090602,
+            "median": 5750000,
+            "min": 2500000,
+            "max": 7000000
+          },
+          {
+            "quality": 3,
+            "count": 12,
+            "share": 0.1111111111111111,
+            "avg": 27723064,
+            "median": 26500000,
+            "min": 24999995,
+            "max": 34500000
+          },
+          {
+            "quality": 4,
+            "count": 1,
+            "share": 0.009259259259259259,
+            "avg": 175000000,
+            "median": 175000000,
+            "min": 175000000,
+            "max": 175000000
+          }
+        ]
+      }
     },
     "bubblegum": {
       "id": "qodk",
@@ -1856,10 +1928,10 @@
   },
   "source": {
     "host": "stalcraftdb.net",
-    "requests": 366,
-    "stubsRejected": 366,
+    "requests": 361,
+    "stubsRejected": 360,
     "rateLimitHits": 0,
-    "carriedForward": 18,
+    "carriedForward": 17,
     "banned": false
   }
 }
